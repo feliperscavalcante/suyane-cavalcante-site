@@ -20,6 +20,18 @@ REGRAS DO ARQUIVO
   parágrafos de "sobre.N", os passos "passo.N.titulo" e "passo.N.texto" e os cartões "pilares_item.N".
   Os números precisam ser seguidos, sem pular nenhum.
 
+PARA REMOVER UM TEXTO
+- Textos que podem ser removidos: depoimento (depoimento.texto e depoimento.autor), nota da primeira
+  tela (hero.nota), local da primeira tela (hero.local), selo "Desde 2021" (hero.selo_titulo e
+  hero.selo_texto) e aviso do rodapé (rodape.aviso).
+- Para remover, deixe a linha de baixo da chave em branco (apague só o texto e mantenha a linha com #).
+  O trecho some da página. Para voltar a mostrar, escreva o texto de novo.
+- Os demais textos são obrigatórios. Se algum for apagado por engano, o erro avisa qual chave faltou.
+- Para remover uma pergunta frequente, um parágrafo, um passo ou um cartão, apague o par inteiro
+  (chave e texto) e renumere os itens seguintes para não ficar nenhum número pulado
+  (por exemplo, ao apagar pergunta.2, a pergunta.3 vira pergunta.2, e assim por diante).
+  Se sobrar um buraco na numeração, o erro avisa.
+
 PARA TROCAR O WHATSAPP
 - whatsapp.numero: 55, DDD e número, só dígitos (exemplo: 5586912345678).
 - whatsapp.mensagem: texto que já aparece pronto para o visitante enviar.
@@ -29,6 +41,15 @@ PARA TROCAR UMA FOTO
 - Abra a pasta img e clique em Add file, Upload files, enviando uma foto com o MESMO nome
   (hero.jpg, faixa.jpg, sobre.jpg, pilares.jpg ou final.jpg). Prefira fotos de até 250 KB.
 - A imagem que aparece na prévia do WhatsApp é a og-image-3.jpg, na pasta principal.
+
+COMO ESCREVER A MENSAGEM DO COMMIT (para manter o histórico organizado)
+- Ao salvar uma alteração no GitHub, há dois campos: o título (Commit message) e a descrição (Extended description).
+- O título deve ter no máximo 50 caracteres, começar com um verbo no presente e dizer o que mudou.
+  Exemplos: "Atualiza texto da primeira tela", "Troca foto da seção Sobre", "Adiciona pergunta frequente".
+- A descrição é opcional, mas ajuda: explique o motivo da mudança e, se foi pedida por alguém, quem pediu.
+  Exemplo: "Texto ajustado a pedido da profissional, após conferência com as regras do conselho."
+- Uma mudança por commit. Se for mexer em assuntos diferentes (um texto e uma foto), salve em dois commits.
+- Verbos sugeridos: Atualiza, Adiciona, Remove, Troca, Corrige, Reverte.
 
 SE ALGO DER ERRADO
 - Abra a aba Actions do repositório. Uma bolinha verde significa que deu certo.

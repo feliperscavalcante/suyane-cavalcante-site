@@ -270,18 +270,18 @@
   <span class="blob b3" data-speed="0.03"></span>
   <div class="wrap hero-grid">
     <div>
-      <p class="eyebrow reveal"><i></i>{{hero.local}}</p>
+      {{?hero.local}}<p class="eyebrow reveal"><i></i>{{hero.local}}</p>{{/?hero.local}}
       <h1 class="reveal" style="--d:.08s">{{hero.titulo}}</h1>
       <p class="hero-sub reveal" style="--d:.16s">{{hero.subtitulo}}</p>
       <div class="hero-cta-row reveal" style="--d:.24s">
         <a class="btn" href="{{whatsapp.link}}" target="_blank" rel="noopener">{{botao.texto}} <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <span class="hero-note">{{hero.nota}}</span>
+        {{?hero.nota}}<span class="hero-note">{{hero.nota}}</span>{{/?hero.nota}}
       </div>
     </div>
     <div class="portrait reveal" style="--d:.12s">
       <span class="shape"></span>
       <div class="frame"><img src="img/hero.jpg" alt="{{hero.foto_alt}}"></div>
-      <div class="badge"><b>{{hero.selo_titulo}}</b>{{hero.selo_texto}}</div>
+      {{?hero.selo_titulo}}<div class="badge"><b>{{hero.selo_titulo}}</b>{{hero.selo_texto}}</div>{{/?hero.selo_titulo}}
     </div>
   </div>
 </section>
@@ -296,10 +296,10 @@
         <p>{{.}}</p>
       </div>
 {{/autoridade}}    </div>
-    <blockquote class="pull reveal">
+    {{?depoimento.texto}}<blockquote class="pull reveal">
       "{{depoimento.texto}}"
-      <cite>{{depoimento.autor}}</cite>
-    </blockquote>
+      {{?depoimento.autor}}<cite>{{depoimento.autor}}</cite>{{/?depoimento.autor}}
+    </blockquote>{{/?depoimento.texto}}
   </div>
 </section>
 
@@ -386,7 +386,7 @@
       <div class="wordmark" style="font-size:1rem;">{{rodape.nome}}<span>{{rodape.linha}}</span></div>
       <a href="{{whatsapp.link}}" target="_blank" rel="noopener">{{rodape.whatsapp}}</a>
     </div>
-    <p class="disclaimer">{{rodape.aviso}}</p>
+    {{?rodape.aviso}}<p class="disclaimer">{{rodape.aviso}}</p>{{/?rodape.aviso}}
   </div>
 </footer>
 

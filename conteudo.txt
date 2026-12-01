@@ -99,7 +99,7 @@ Terapia Ocupacional Infantil
 Formação e reconhecimento
 
 # autoridade.titulo
-Uma base técnica construída com cuidado, e reconhecida além do consultório.
+Uma trajetória construída com conhecimento, dedicação e cuidado.
 
 # autoridade.1
 Terapeuta ocupacional infantil desde 2021, com pós-graduação em Análise do Comportamento Aplicada (ABA) e Certificação Internacional em Integração Sensorial de Ayres® pela University of Southern California (USC).
@@ -109,12 +109,6 @@ Formação complementar voltada à prática clínica infantil, com capacitaçõe
 
 # autoridade.3
 Atuação integrada com a família, a equipe terapêutica e a equipe escolar da criança, favorecendo a continuidade do cuidado para além das sessões.
-
-# depoimento.texto
-A T.O. que amamos conhecer. Na hora de ir para a terapia, era o nome dela que eu ouvia várias vezes, vamos ver a tia Su. Obrigada pelo amor e cuidado com meu príncipe.
-
-# depoimento.autor
-Mãe de paciente
 
 ## ------------------------------------------------------------
 ## FAIXA DE FOTO GRANDE

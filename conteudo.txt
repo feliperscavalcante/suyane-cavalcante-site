@@ -1,0 +1,279 @@
+## ============================================================
+## TEXTOS DO SITE
+## Como usar:
+## 1. Cada texto fica logo abaixo da sua linha que começa com # (cerquilha e espaço).
+## 2. Mude apenas o texto. Não apague nem altere as linhas que começam com #.
+## 3. Linhas que começam com ## são anotações e não aparecem no site.
+## 4. *palavra* deixa em italico e **palavra** deixa em negrito.
+## 5. Não é preciso usar aspas, e pode quebrar o texto em varias linhas.
+## ============================================================
+
+## ------------------------------------------------------------
+## SITE: título da aba do navegador e descrição que aparece no Google e no WhatsApp. O endereço precisa terminar com barra.
+## ------------------------------------------------------------
+# site.titulo
+Suyane Cavalcante | Terapeuta Ocupacional
+
+# site.descricao
+Terapia Ocupacional Infantil com abordagem em Integração Sensorial de Ayres®, em consultório particular no Horto, Teresina. Agende uma conversa.
+
+# site.endereco
+https://suyanecavalcante.com.br/
+
+# site.descricao_curta
+Terapia Ocupacional Infantil com Integração Sensorial de Ayres®. Atendimento no Horto, Teresina. Agende uma conversa.
+
+# site.imagem_previa
+og-image-3.jpg
+
+# site.imagem_previa_alt
+Suyane Cavalcante, terapeuta ocupacional infantil, sorrindo em seu consultório
+
+## ------------------------------------------------------------
+## WHATSAPP: número com 55 e DDD, apenas números. A mensagem é o texto que já aparece pronto para o visitante enviar.
+## ------------------------------------------------------------
+# whatsapp.numero
+5586981491733
+
+# whatsapp.mensagem
+Olá, Suyane! Vi o seu site e gostaria de agendar uma conversa sobre o acompanhamento do meu filho.
+
+## ------------------------------------------------------------
+## TOPO DA PÁGINA, MENU E BOTÕES
+## ------------------------------------------------------------
+# cabecalho.nome
+Suyane Cavalcante
+
+# cabecalho.profissao
+Terapeuta Ocupacional
+
+# menu.sobre
+Sobre
+
+# menu.atuacao
+Atuação
+
+# menu.acompanhamento
+Acompanhamento
+
+# menu.perguntas
+Perguntas
+
+# botao.texto
+Agendar uma conversa
+
+# botao.flutuante_aria
+Agendar uma conversa pelo WhatsApp
+
+# botao.flutuante
+Agendar conversa
+
+## ------------------------------------------------------------
+## PRIMEIRA TELA
+## ------------------------------------------------------------
+# hero.local
+Teresina · Bairro Horto
+
+# hero.titulo
+Cada criança descobre o mundo de um jeito único. O cuidado começa ao *compreender suas necessidades e potencialidades.*
+
+# hero.subtitulo
+Atendimento especializado em Terapia Ocupacional Infantil, com abordagem em Integração Sensorial de Ayres®, promovendo autonomia e participação da criança nas atividades do dia a dia, em consultório particular no Horto, em Teresina.
+
+# hero.nota
+Agenda reduzida, atendimento individualizado
+
+# hero.foto_alt
+Suyane Cavalcante, terapeuta ocupacional infantil, sorrindo em seu consultório, ao lado de uma piscina de bolinhas e prateleiras de brinquedos
+
+# hero.selo_titulo
+Desde 2021
+
+# hero.selo_texto
+Terapia Ocupacional Infantil
+
+## ------------------------------------------------------------
+## FORMAÇÃO (faixa escura) E DEPOIMENTO
+## ------------------------------------------------------------
+# autoridade.rotulo
+Formação e reconhecimento
+
+# autoridade.titulo
+Uma base técnica construída com cuidado, e reconhecida além do consultório.
+
+# autoridade.1
+Terapeuta ocupacional infantil desde 2021, com pós-graduação em Análise do Comportamento Aplicada (ABA) e Certificação Internacional em Integração Sensorial de Ayres® pela University of Southern California (USC).
+
+# autoridade.2
+Formação complementar voltada à prática clínica infantil, com capacitações em motricidade fina e escrita, seletividade alimentar, desfralde e uso de instrumentos específicos de avaliação.
+
+# autoridade.3
+Atuação integrada com a família, a equipe terapêutica e a equipe escolar da criança, favorecendo a continuidade do cuidado para além das sessões.
+
+# depoimento.texto
+A T.O. que amamos conhecer. Na hora de ir para a terapia, era o nome dela que eu ouvia várias vezes, vamos ver a tia Su. Obrigada pelo amor e cuidado com meu príncipe.
+
+# depoimento.autor
+Mãe de paciente
+
+## ------------------------------------------------------------
+## FAIXA DE FOTO GRANDE
+## ------------------------------------------------------------
+# faixa.rotulo
+Filosofia de trabalho
+
+# faixa.foto_alt
+Suyane Cavalcante rindo dentro de uma piscina de bolinhas coloridas, com bolinhas no ar
+
+# faixa.frase
+A família não é espectadora do tratamento: *é parte dele.*
+
+## ------------------------------------------------------------
+## FILOSOFIA DE TRABALHO (cada número abaixo é um parágrafo; o 1 é o destaque maior; **assim** deixa em negrito)
+## ------------------------------------------------------------
+# sobre.foto_alt
+Suyane Cavalcante em pé, sorrindo, em frente à logomarca do seu consultório
+
+# sobre.rotulo
+Filosofia de trabalho
+
+# sobre.1
+Atuo como terapeuta ocupacional infantil desde 2021. Meu olhar parte da compreensão de cada criança, das atividades que fazem parte do seu cotidiano e das dificuldades que podem estar interferindo em sua autonomia, participação e desenvolvimento.
+
+# sobre.2
+A partir da avaliação, busco compreender não apenas o que a criança apresenta, mas como isso repercute no brincar, na escola, no autocuidado e na convivência com outras pessoas.
+
+# sobre.3
+A Integração Sensorial de Ayres® é uma das abordagens que fundamentam minha prática clínica, especialmente quando aspectos do processamento sensorial estão relacionados às dificuldades apresentadas pela criança. O acompanhamento é construído a partir das necessidades individuais e das demandas funcionais identificadas em cada caso.
+
+# sobre.4
+Entendo a terapia ocupacional como um processo compartilhado. **A família não é espectadora do tratamento: é parte dele.** Da mesma forma, procuro manter diálogo com a escola e com outros profissionais que acompanham a criança, porque o desenvolvimento acontece em vários ambientes ao mesmo tempo, não apenas dentro do consultório.
+
+# sobre.5
+Atendo em consultório particular, no Horto, com uma prática individualizada, pautada nas necessidades de cada criança.
+
+## ------------------------------------------------------------
+## COMO TRABALHO (três cartões ao lado da foto)
+## ------------------------------------------------------------
+# pilares.rotulo
+Como trabalho
+
+# pilares.titulo
+Três pilares que sustentam o cuidado.
+
+# pilares.foto_alt
+Suyane Cavalcante sentada em um colchão verde, brincando com bolhas de sabão no ambiente de atendimento
+
+# pilares_item.1.titulo
+Formação sólida e atualização constante
+
+# pilares_item.1.texto
+Pós-graduação em Análise do Comportamento Aplicada (ABA) e Certificação Internacional em Integração Sensorial de Ayres® pela University of Southern California (USC). Possuo formação complementar em Avaliação Estruturada em Integração Sensorial, Avaliação das Competências Motoras no TEA, Dificuldades Alimentares, Motricidade Fina e Escrita e Desfralde.
+
+# pilares_item.2.titulo
+Rede de cuidado integrada
+
+# pilares_item.2.texto
+Comunicação com a família, a equipe terapêutica e a escola, buscando alinhar objetivos e estratégias que favoreçam a participação da criança nos diferentes contextos do seu cotidiano.
+
+# pilares_item.3.titulo
+Acompanhamento próximo da família
+
+# pilares_item.3.texto
+Orientações e devolutivas individualizadas, considerando as necessidades da criança, sua rotina e a realidade de cada família.
+
+## ------------------------------------------------------------
+## ACOMPANHAMENTO (quatro passos; os números romanos são colocados sozinhos)
+## ------------------------------------------------------------
+# processo.rotulo
+Como se dá o acompanhamento
+
+# processo.titulo
+Do primeiro encontro ao acompanhamento regular.
+
+# passo.1.titulo
+Entrevista inicial com a família
+
+# passo.1.texto
+Anamnese com os responsáveis para conhecer a história da criança, sua rotina, suas necessidades e as principais questões que motivaram a busca pela Terapia Ocupacional.
+
+# passo.2.titulo
+Avaliação da criança
+
+# passo.2.texto
+Avaliação em consultório, por meio de observações clínicas e aplicação de instrumentos padronizados, selecionados de acordo com as necessidades de cada criança.
+
+# passo.3.titulo
+Devolutiva e plano terapêutico
+
+# passo.3.texto
+Encontro com a família para apresentar e explicar os resultados da avaliação, alinhar os objetivos do acompanhamento, construir o plano terapêutico e definir a frequência indicada para as sessões.
+
+# passo.4.titulo
+Acompanhamento terapêutico
+
+# passo.4.texto
+A partir do plano terapêutico, inicia-se o acompanhamento em sessões regulares, com objetivos individualizados e reavaliados ao longo do processo, de acordo com a evolução e as necessidades da criança.
+
+## ------------------------------------------------------------
+## PERGUNTAS FREQUENTES (cada número é uma pergunta com a sua resposta)
+## ------------------------------------------------------------
+# faq.rotulo
+Perguntas frequentes
+
+# faq.titulo
+Dúvidas comuns de quem está começando.
+
+# pergunta.1.pergunta
+O que é a Terapia Ocupacional e como ela pode ajudar meu filho?
+
+# pergunta.1.resposta
+A Terapia Ocupacional atua para favorecer a autonomia e a participação da criança nas atividades do seu dia a dia. Na infância, o acompanhamento pode envolver dificuldades no brincar, na alimentação, na higiene, no vestuário, nas atividades escolares e na participação social, considerando as necessidades de cada criança.
+
+# pergunta.2.pergunta
+Como acontecem as sessões de Terapia Ocupacional?
+
+# pergunta.2.resposta
+Na infância, a terapia acontece por meio do brincar. As brincadeiras e atividades são planejadas de acordo com os objetivos terapêuticos de cada criança, criando oportunidades para desenvolver habilidades importantes para sua autonomia e participação no dia a dia.
+
+# pergunta.3.pergunta
+É necessário ter um diagnóstico para iniciar a Terapia Ocupacional?
+
+# pergunta.3.resposta
+Não. A necessidade de acompanhamento é definida a partir das dificuldades apresentadas pela criança e do impacto delas em sua participação e autonomia no dia a dia. A avaliação pode ser realizada mesmo quando ainda não há um diagnóstico estabelecido.
+
+# pergunta.4.pergunta
+Como funciona a avaliação em Terapia Ocupacional?
+
+# pergunta.4.resposta
+O processo inclui entrevista com os responsáveis, avaliação da criança em consultório, observações clínicas e utilização de instrumentos de avaliação de acordo com cada caso. Ao final, é realizada uma devolutiva à família com os resultados e as recomendações.
+
+# pergunta.5.pergunta
+O que é a Integração Sensorial de Ayres®?
+
+# pergunta.5.resposta
+É uma abordagem utilizada pela Terapia Ocupacional para avaliar e intervir em dificuldades relacionadas ao processamento das informações sensoriais e à forma como elas repercutem na participação da criança em suas atividades cotidianas.
+
+## ------------------------------------------------------------
+## CHAMADA FINAL
+## ------------------------------------------------------------
+# final.titulo
+Se você tem dúvidas sobre o desenvolvimento do seu filho, uma conversa pode ser o primeiro passo para compreender suas necessidades e saber como ajudá-lo.
+
+# final.foto_alt
+Suyane Cavalcante sorrindo, sentada no ambiente de atendimento, com prateleiras de brinquedos ao fundo
+
+## ------------------------------------------------------------
+## RODAPÉ
+## ------------------------------------------------------------
+# rodape.nome
+Suyane Cavalcante
+
+# rodape.linha
+Terapeuta Ocupacional · CREFITO-14/22336-TO · Teresina, PI
+
+# rodape.whatsapp
+WhatsApp (86) 98149-1733
+
+# rodape.aviso
+As informações apresentadas nesta página têm caráter institucional e informativo, não constituindo diagnóstico, promessa de resultado terapêutico ou substituto de avaliação profissional presencial.

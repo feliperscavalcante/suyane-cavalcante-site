@@ -1,0 +1,45 @@
+COMO EDITAR O SITE DA SUYANE
+============================
+
+Todos os textos do site ficam no arquivo conteudo.txt. Não é preciso mexer em código.
+
+PARA MUDAR UM TEXTO
+1. No GitHub, abra o repositório e clique em conteudo.txt.
+2. Clique no ícone de lápis (Edit this file), no canto superior direito do arquivo.
+3. Use Ctrl+F para achar o trecho que quer mudar e altere somente o texto.
+   Não apague nem altere as linhas que começam com "# " (elas dizem onde cada texto aparece).
+4. Clique em "Commit changes" (botão verde) e depois em "Commit changes" de novo.
+5. Em cerca de 1 a 2 minutos o site é atualizado sozinho. Atualize a página com Ctrl+Shift+R.
+
+REGRAS DO ARQUIVO
+- *palavra* deixa em itálico e **palavra** deixa em negrito.
+- Não use aspas para envolver o texto. Pode quebrar o texto em várias linhas.
+- Linhas que começam com ## são anotações e não aparecem no site.
+- Para adicionar uma pergunta frequente, copie o par pergunta.N.pergunta e pergunta.N.resposta,
+  use o próximo número (por exemplo, pergunta.6.pergunta) e preencha. O mesmo vale para os
+  parágrafos de "sobre.N", os passos "passo.N.titulo" e "passo.N.texto" e os cartões "pilares_item.N".
+  Os números precisam ser seguidos, sem pular nenhum.
+
+PARA TROCAR O WHATSAPP
+- whatsapp.numero: 55, DDD e número, só dígitos (exemplo: 5586912345678).
+- whatsapp.mensagem: texto que já aparece pronto para o visitante enviar.
+- O rodapé mostra o número em rodape.whatsapp, que é um texto separado.
+
+PARA TROCAR UMA FOTO
+- Abra a pasta img e clique em Add file, Upload files, enviando uma foto com o MESMO nome
+  (hero.jpg, faixa.jpg, sobre.jpg, pilares.jpg ou final.jpg). Prefira fotos de até 250 KB.
+- A imagem que aparece na prévia do WhatsApp é a og-image-3.jpg, na pasta principal.
+
+SE ALGO DER ERRADO
+- Abra a aba Actions do repositório. Uma bolinha verde significa que deu certo.
+- Um X vermelho significa que há um erro. Clique na linha, depois em "publicar" e leia a mensagem
+  que começa com "ERRO:". O site continua no ar com a versão anterior até o erro ser corrigido.
+- Para voltar atrás: abra conteudo.txt, clique em History, escolha a versão boa,
+  clique em "..." e depois em "Revert" ou copie o texto antigo de volta.
+
+ARQUIVOS DESTA PASTA
+- conteudo.txt: os textos (o que você edita).
+- modelo.html: o desenho da página (não mexer, a não ser com ajuda).
+- build.py: o programa que monta o site (não mexer).
+- img/: as fotos do site.
+- .github/workflows/publicar.yml: a automação do GitHub que publica o site.

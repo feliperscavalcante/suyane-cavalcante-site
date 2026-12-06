@@ -247,7 +247,14 @@
     .sobre-text .label { margin-top: 8px; }
   }
 </style>
-</head>
+{{?analytics.id}}<script async src="https://www.googletagmanager.com/gtag/js?id={{analytics.id}}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', '{{analytics.id}}');
+</script>
+{{/?analytics.id}}</head>
 <body>
 <div class="progress" id="progress"></div>
 
@@ -260,7 +267,7 @@
       <a href="#processo">{{menu.acompanhamento}}</a>
       <a href="#perguntas">{{menu.perguntas}}</a>
     </nav>
-    <a class="pill" href="{{whatsapp.link}}" target="_blank" rel="noopener">{{botao.texto}}</a>
+    <a class="pill" href="{{whatsapp.link}}" data-wa="cabecalho" target="_blank" rel="noopener">{{botao.texto}}</a>
   </div>
 </header>
 
@@ -274,7 +281,7 @@
       <h1 class="reveal" style="--d:.08s">{{hero.titulo}}</h1>
       <p class="hero-sub reveal" style="--d:.16s">{{hero.subtitulo}}</p>
       <div class="hero-cta-row reveal" style="--d:.24s">
-        <a class="btn" href="{{whatsapp.link}}" target="_blank" rel="noopener">{{botao.texto}} <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn" href="{{whatsapp.link}}" data-wa="primeira_tela" target="_blank" rel="noopener">{{botao.texto}} <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         {{?hero.nota}}<span class="hero-note">{{hero.nota}}</span>{{/?hero.nota}}
       </div>
     </div>
@@ -374,7 +381,7 @@
   <div class="wrap cta-grid">
     <div>
       <h2 class="reveal">{{final.titulo}}</h2>
-      <a class="btn reveal" style="--d:.1s" href="{{whatsapp.link}}" target="_blank" rel="noopener">{{botao.texto}} <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn reveal" style="--d:.1s" href="{{whatsapp.link}}" data-wa="final" target="_blank" rel="noopener">{{botao.texto}} <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
     <div class="cta-photo reveal" style="--d:.1s"><img src="img/final.jpg" alt="{{final.foto_alt}}"></div>
   </div>
@@ -384,13 +391,14 @@
   <div class="wrap">
     <div class="footer-grid">
       <div class="wordmark" style="font-size:1rem;">{{rodape.nome}}<span>{{rodape.linha}}</span></div>
-      <a href="{{whatsapp.link}}" target="_blank" rel="noopener">{{rodape.whatsapp}}</a>
+      <a href="{{whatsapp.link}}" data-wa="rodape" target="_blank" rel="noopener">{{rodape.whatsapp}}</a>
     </div>
     {{?rodape.aviso}}<p class="disclaimer">{{rodape.aviso}}</p>{{/?rodape.aviso}}
+    {{?rodape.cookies}}<p class="disclaimer">{{rodape.cookies}}</p>{{/?rodape.cookies}}
   </div>
 </footer>
 
-<a class="pill float" id="float" href="{{whatsapp.link}}" target="_blank" rel="noopener" aria-label="{{botao.flutuante_aria}}">
+<a class="pill float" id="float" href="{{whatsapp.link}}" data-wa="flutuante" target="_blank" rel="noopener" aria-label="{{botao.flutuante_aria}}">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.7-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>
   {{botao.flutuante}}
 </a>
@@ -451,6 +459,12 @@
   function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('resize', onScroll);
+  // medição: clique em qualquer botão do WhatsApp (só envia se o Google Analytics estiver ativo)
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[data-wa]') : null;
+    if (!a || typeof gtag !== 'function') return;
+    gtag('event', 'clique_whatsapp', { local: a.getAttribute('data-wa'), transport_type: 'beacon' });
+  });
   update();
 })();
 </script>

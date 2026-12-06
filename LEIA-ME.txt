@@ -23,7 +23,7 @@ REGRAS DO ARQUIVO
 PARA REMOVER UM TEXTO
 - Textos que podem ser removidos: depoimento (depoimento.texto e depoimento.autor), nota da primeira
   tela (hero.nota), local da primeira tela (hero.local), selo "Desde 2021" (hero.selo_titulo e
-  hero.selo_texto) e aviso do rodapé (rodape.aviso).
+  hero.selo_texto) e aviso do rodapé (rodape.aviso) e aviso de cookies (rodape.cookies).
 - Para remover, deixe a linha de baixo da chave em branco (apague só o texto e mantenha a linha com #).
   O trecho some da página. Para voltar a mostrar, escreva o texto de novo.
 - Os demais textos são obrigatórios. Se algum for apagado por engano, o erro avisa qual chave faltou.
@@ -31,6 +31,16 @@ PARA REMOVER UM TEXTO
   (chave e texto) e renumere os itens seguintes para não ficar nenhum número pulado
   (por exemplo, ao apagar pergunta.2, a pergunta.3 vira pergunta.2, e assim por diante).
   Se sobrar um buraco na numeração, o erro avisa.
+
+PARA VER AS VISITAS E OS CLIQUES NO WHATSAPP
+- O site usa o Google Analytics 4. O código de medição fica em analytics.id (começa com G-).
+  Se essa linha ficar em branco, o site não mede nada. Se remover a medição, remova também rodape.cookies.
+- Acesse analytics.google.com. Relatórios, Tempo real mostra quem está no site agora.
+- Cliques no WhatsApp: Relatórios, Engajamento, Eventos, evento clique_whatsapp.
+- Cada botão se identifica no parâmetro "local": cabecalho, primeira_tela, final, rodape e flutuante.
+  Para ver por botão, registre "local" em Administrador, Definições personalizadas, Dimensões personalizadas
+  (escopo Evento, parâmetro do evento: local).
+- Os relatórios comuns levam de 24 a 48 horas para atualizar.
 
 PARA TROCAR O WHATSAPP
 - whatsapp.numero: 55, DDD e número, só dígitos (exemplo: 5586912345678).

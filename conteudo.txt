@@ -39,6 +39,12 @@ Suyane Cavalcante, terapeuta ocupacional infantil, sorrindo em seu consultório
 Olá, Suyane! Vi o seu site e gostaria de agendar uma conversa sobre o acompanhamento do meu filho.
 
 ## ------------------------------------------------------------
+## MEDIÇÃO DE VISITAS E CLIQUES (Google Analytics). Código que começa com G-. Se esta linha ficar em branco, o site não mede nada.
+## ------------------------------------------------------------
+# analytics.id
+G-PNJ2CBE7X0
+
+## ------------------------------------------------------------
 ## TOPO DA PÁGINA, MENU E BOTÕES
 ## ------------------------------------------------------------
 # cabecalho.nome
@@ -271,3 +277,7 @@ WhatsApp (86) 98149-1733
 
 # rodape.aviso
 As informações apresentadas nesta página têm caráter institucional e informativo, não constituindo diagnóstico, promessa de resultado terapêutico ou substituto de avaliação profissional presencial.
+
+## Aviso de cookies (aparece no rodapé). Deixe em branco para remover. Recomendado manter enquanto a medição estiver ativa.
+# rodape.cookies
+Este site usa cookies do Google Analytics apenas para contar visitas e cliques de forma estatística, sem identificar quem acessa.
